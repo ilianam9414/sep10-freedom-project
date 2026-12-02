@@ -76,7 +76,6 @@ Topic: **Architechture**
   * 
 
 
-
 ## Part B: possible future technology
 * A gadget that would write in the air.
   * when wanting to draw something right in the air so that way you could make the measurement right in the spot
