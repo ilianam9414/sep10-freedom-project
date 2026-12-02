@@ -2,8 +2,8 @@
 Topic: **Architechture**
 
 ## Overview/Introduction/Context
-* 
-* 
+* Architecture is the process of making and planning buildings and other physical structures. It combines engineering, mathematics and creavity.
+* Architects use a lot of software and hardware tools to design future structures. 
 
 ## Part A: existing technology
 
