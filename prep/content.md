@@ -73,7 +73,8 @@ Topic: **Architechture**
   * can print certain building structures
 * VR- Virtual reality
   * lets architects experience a building at full scale before construction
-  * 
+  * overlay digital building information not physical environment
+  * combines virtual models with real world surroundings
 
 
 ## Part B: possible future technology
