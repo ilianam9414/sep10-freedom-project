@@ -8,21 +8,76 @@ Topic: **Architechture**
 ## Part A: existing technology
 
 ##### Software
-* 
+* Autodesk Revit
+  * It creates 3D building models that contain information
+    * about walls
+    * about windows
+    * about materials
+    * and other structural elements
+* Rhino 3D
+  * Creates complex shapes
+  * Can create curved building
+  * Parametric designs
+  * Can change design parameters
+* SketchUp
+  * allows architects to quickly create 3D models
+    * houses
+    * interiors
+    * buildings
+* AutoCAD
+  * used for technical drawings
+  * for floor plans
+  * elevations
+  * construction documentation
+* Archicad
+  * software used to design buildings
+  * organize building information
+  * produce construction documentation
+* AI- Artificial Intelligence
+  * generate building designs
+    * create multiple design concepts
+    * supports early stage planning analysis
+    * optimize floor plans
+  * Analyzes building sites
+    * evaluate sunlight
+    * evaluate wind
+    * evaluate noise
+    * evaluate surrondings
+  * Generates realistic images
+    * turn basic 3D models into realistic architectural visuals
+    * compares different building shapes and layouts
+  
 
 ##### Hardware
- * Augmented reality(AR)
-   *With VR, architects can create virtual prototypes of their work and see how they look at a model before they're even created in real life. This helps to speed up the design process and make it more efficient.
- * 3d pen
-   * can make models using 
+* Computers
+  * powerful computers to run demanding 3D modeling
+    * rending
+    * simulation programs
+  * process complex calculations and models
+  * render detailed 3D buildings and realistic environments
+* 3D scanners
+  * can scan physical spaces and turn them into digital representations
+  * measures distance using laser light
+  * captures walls, ceilings, floors and structural details
+  * helps document existing buildings
+* Drones
+  * collects information about constructions
+  * photographs land from above
+  * creates #d maps using phorogrammetry
+  * document construction progress
+  * inspects difficult to reach building exteriots
+  * help analyze the surrounding environments
+* 3D printers
+  * creates small models
+  * produces larger components
+  * can print certain building structures
+* VR- Virtual reality
+  * lets architects experience a building at full scale before construction
+  * 
+
+
 
 ## Part B: possible future technology
-* VR glasses that would read your mind and visualize the building or a house that  you're thinking of.
-
-* A  scanner that would show the 3D model of a building and houses
-
-* A simulation that you could enter in order to check how practical the room and its design is.
-
 * A gadget that would write in the air.
   * when wanting to draw something right in the air so that way you could make the measurement right in the spot
   * see how something would look like
