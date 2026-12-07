@@ -7,7 +7,7 @@ Topic: **Architechture**
 
 ## Part A: existing technology
 
-##### Software
+#### Software
 * Autodesk Revit
   * It creates 3D building models that contain information
     * about walls
@@ -48,7 +48,7 @@ Topic: **Architechture**
     * compares different building shapes and layouts
   
 
-##### Hardware
+#### Hardware
 * Computers
   * powerful computers to run demanding 3D modeling
     * rending
