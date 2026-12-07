@@ -82,5 +82,4 @@ Topic: **Architechture**
   * when wanting to draw something right in the air so that way you could make the measurement right in the spot
   * see how something would look like
   * for example, when making a kitchen counter and wanted to check how it would look like, you can draw right in the air to see how it would look and see how practical it would be
- 
 *
